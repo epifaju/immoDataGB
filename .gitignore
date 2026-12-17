@@ -33,6 +33,10 @@ id_rsa*
 *.iml
 .vscode/
 .cursor/
+!.cursor/agents/
+!.cursor/agents/**
+!.cursor/rules/
+!.cursor/rules/**
 .superpowers/
 .DS_Store
 Thumbs.db

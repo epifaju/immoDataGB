@@ -32,7 +32,7 @@ id_rsa*
 .idea/
 *.iml
 .vscode/
-.cursor/
+.cursor/*
 !.cursor/agents/
 !.cursor/agents/**
 !.cursor/rules/

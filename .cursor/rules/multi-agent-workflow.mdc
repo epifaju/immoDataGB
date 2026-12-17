@@ -1,0 +1,27 @@
+---
+description: Workflow multi-agent immoDataGB — délégation et ordre de travail
+alwaysApply: true
+---
+
+# Multi-agent immoDataGB
+
+Les sous-agents projet vivent dans `.cursor/agents/`. Pour une feature, un bloc PRD ou un changement multi-couches, démarrer via **orchestrator** (ou suivre le même ordre).
+
+## Ordre recommandé
+
+1. `product-guardian` — un seul bloc PRD + critères de done
+2. `orchestrator` — plan et délégation
+3. `database-architect` — si schéma / Flyway
+4. `api-contract` — si endpoint / DTO / erreurs
+5. `backend-developer` et/ou `frontend-developer` (et `gis-specialist` si spatial)
+6. `devops` — si Compose / CI / MinIO / Martin
+7. `security-auditor` — auth, documents, secrets, RBAC
+8. `tester` — preuves exécutables
+9. `reviewer` — verdict avant merge
+
+## Règles
+
+- Un seul bloc PRD (0–8) par demande ; phases 2–4 hors scope sauf demande explicite
+- Ne pas coder plusieurs spécialités en parallèle sans plan orchestrateur
+- Invoquer un agent : « Use the \<name\> subagent to … »
+- Références : `prd-immo-guinee-bissau-optimise.md`, `.cursorrules`

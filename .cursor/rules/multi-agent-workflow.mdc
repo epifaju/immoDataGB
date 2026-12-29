@@ -13,11 +13,12 @@ Les sous-agents projet vivent dans `.cursor/agents/`. Pour une feature, un bloc 
 2. `orchestrator` — plan et délégation
 3. `database-architect` — si schéma / Flyway
 4. `api-contract` — si endpoint / DTO / erreurs
-5. `backend-developer` et/ou `frontend-developer` (et `gis-specialist` si spatial)
-6. `devops` — si Compose / CI / MinIO / Martin
-7. `security-auditor` — auth, documents, secrets, RBAC
-8. `tester` — preuves exécutables
-9. `reviewer` — verdict avant merge
+5. `ui-ux-designer` si nouvel écran, parcours, formulaire ou refonte visuelle
+6. `backend-developer` et/ou `frontend-developer` (et `gis-specialist` si spatial)
+7. `devops` — si Compose / CI / MinIO / Martin
+8. `security-auditor` — auth, documents, secrets, RBAC
+9. `tester` — preuves exécutables
+10. `reviewer` — verdict avant merge
 
 ## Règles
 

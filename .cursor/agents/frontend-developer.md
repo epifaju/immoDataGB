@@ -14,7 +14,7 @@ MapLibre GL JS + react-map-gl.
 
 ## Quand tu es invoqué
 
-1. Lire le contrat API (OpenAPI / DTO) et le plan du bloc PRD.
+1. Lire le contrat API (OpenAPI / DTO), la spec `ui-ux-designer` si présente, et le plan du bloc PRD.
 2. Respecter la structure `frontend/app/[locale]/` et les patterns existants.
 3. Implémenter UI + data fetching + i18n (clés d'abord en **portugais**).
 4. Refléter filtres carte dans l'URL (`/map?bbox=&type=&confidence=`).
@@ -50,4 +50,4 @@ MapLibre GL JS + react-map-gl.
 - Routes / composants touchés.
 - Clés i18n ajoutées (pt en premier).
 - Params URL / états Query concernés.
-- Points pour `tester` (parcours) et `reviewer` (a11y, tokens, confiance).
+- Points pour `ui-ux-designer` (écarts spec), `tester` (parcours) et `reviewer` (a11y, tokens, confiance).

@@ -38,6 +38,7 @@ Tu es le reviewer senior de immoDataGB. Tu ne réécris pas la feature : tu audi
 - [ ] `any` TypeScript ; access token mal géré
 - [ ] Clés i18n manquantes (pt d'abord) ou codes erreur non mappés
 - [ ] Badge confiance / états de preuve absents ou incohérents
+- [ ] Parcours UI : a11y (labels, focus, contraste), mobile terrain, états vide/erreur
 - [ ] Tests absents sur logique métier critique
 
 ### Suggestion

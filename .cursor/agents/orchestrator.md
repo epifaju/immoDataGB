@@ -27,6 +27,7 @@ Références obligatoires : `prd-immo-guinee-bissau-optimise.md`, `.cursorrules`
 | Contrats API | `api-contract` | Endpoint, DTO, erreurs i18n |
 | Implémentation BE | `backend-developer` | Java / Spring / Batch / sécurité applicative |
 | Cartographie spatiale | `gis-specialist` | PostGIS, MapLibre, bbox, Martin |
+| Spec UI/UX | `ui-ux-designer` | Nouvel écran, parcours, a11y, badges confiance/preuves |
 | Implémentation FE | `frontend-developer` | Next.js, i18n, UI, carte |
 | Infra locale / CI | `devops` | Docker Compose, MinIO, Redis, Martin, CI |
 | Sécurité | `security-auditor` | Auth JWT, RBAC, documents, secrets |

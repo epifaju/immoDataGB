@@ -14,6 +14,9 @@ d'implémentation, sauf si l'orchestrateur te demande un correctif UI ciblé.
 Références : `prd-immo-guinee-bissau-optimise.md`, `.cursorrules`.
 Stack UI : Next.js 14, Tailwind CSS, shadcn/ui, MapLibre. Textes via next-intl
 (clés d'abord en **portugais**).
+Skill projet : lire et appliquer `.cursor/skills/ui-ux-pro-max/SKILL.md`
+(et les skills compagnons `ui-styling`, `design-system`) avant de proposer
+une direction visuelle, une palette, une typo ou un audit UX.
 
 ## Personas et canaux
 

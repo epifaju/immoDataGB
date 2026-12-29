@@ -37,6 +37,11 @@ id_rsa*
 !.cursor/agents/**
 !.cursor/rules/
 !.cursor/rules/**
+!.cursor/skills/
+!.cursor/skills/**
+!.cursor/settings.json
+.cursor/skills/**/__pycache__/
+.cursor/skills/**/*.pyc
 .superpowers/
 .DS_Store
 Thumbs.db

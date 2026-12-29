@@ -30,3 +30,11 @@ Use the reviewer subagent to review the current uncommitted changes
 Flux type feature : `product-guardian` → `orchestrator` → `ui-ux-designer` (si écran) → spécialistes → `tester` → `reviewer`.
 
 La règle `.cursor/rules/multi-agent-workflow.mdc` rappelle cet ordre à chaque session.
+
+## Plugins et skills projet
+
+| Outil | Rôle | Emplacement |
+|-------|------|-------------|
+| Superpowers | TDD, debug, plans, revue | plugin activé dans `.cursor/settings.json` |
+| Ponytail | Solutions minimales, revue/audit de simplicité | `.cursor/skills/ponytail*` |
+| UI UX Pro Max | Design system, UX, accessibilité, stack UI | `.cursor/skills/ui-ux-pro-max` (+ skills compagnons) |
